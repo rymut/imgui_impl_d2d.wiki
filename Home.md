@@ -2,6 +2,13 @@
 
 # Changelog
 
+* 2024-10-30: Working font rendering
+
+  * 🚧 rendering text using WriteFactory
+  * 🐛 memory leak due to not releasing font objects
+
+![Text rendering with WriteFactory](assets/progress/0004-render-text-with-write-factory.png "Text rendering using WriteFactory")
+
 * 2024-01-11: Fixed gradients rendering
 
   * 🐛 wrong handling of fill anty-aliasing.
